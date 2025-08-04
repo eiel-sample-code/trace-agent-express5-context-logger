@@ -1,0 +1,17 @@
+{
+  "name": "express4",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "@google-cloud/logging-winston": "^6.0.1",
+    "@google-cloud/trace-agent": "^8.0.0",
+    "express": "^5.1.0",
+    "winston": "^3.17.0"
+  }
+}
